@@ -1,6 +1,6 @@
 # HexHunt
 
-**An evidence-first agentic security platform for authorized web reconnaissance.**
+**An experimental Multi-Agent AI orchestration, pre-execution tool guardrail, and evidence-grounded benchmarking platform** *(evaluated on authorized web-service reconnaissance)*.
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Linux-2ea44f.svg)](#install)
@@ -9,6 +9,13 @@
 HexHunt is an experimental desktop platform for authorized web-security research. Its Rust runtime lets an AI agent choose reconnaissance actions, validates every action against an explicit scope, executes tools locally, and preserves the resulting evidence for review.
 
 > Use HexHunt only on systems you own or have explicit permission to test.
+
+### Core AI & Autonomous Multi-Agent Architecture
+
+- **Information-Gain Planner & Adaptive Decision Loop:** Ranks candidate actions by expected information gain rather than executing static scripts.
+- **Deterministic Pre-Execution Policy Gatekeeper:** Rust runtime validates every LLM-proposed tool call against explicit scope and operational boundaries before execution.
+- **Evidence-Grounded Hallucination Mitigation:** Strictly separates *observations*, *hypotheses* (with critic feedback), and *proven evidence* linked to recorded `ToolResults`.
+- **Reproducible Multi-Axis Benchmarking (`HexHunt-Bench`):** Evaluates autonomous agent discovery quality, evidence grounding, token/step efficiency, stopping behavior, and safety across 12 Gold cases (5 deterministic variants each).
 
 ![HexHunt Run Theater showing a real persisted reconnaissance run](docs/assets/hexhunt-theater-overview.png)
 
